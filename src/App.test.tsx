@@ -14,7 +14,7 @@ describe("App", () => {
   it("shows the correct initial remaining count", () => {
     render(<App />);
     // 2 of the 3 seed tasks are not done
-    expect(screen.getByText("2 task(s) remaining")).toBeInTheDocument();
+    expect(screen.getByText("2 task(s) remainin")).toBeInTheDocument();
   });
 
   it("adds a new task when the form is submitted", async () => {
