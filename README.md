@@ -40,7 +40,7 @@ Rebuilds and deploys to **GitHub Pages** (free, zero external signup — good fo
 
 ### `.github/workflows/rollback.yml` — manually triggered
 
-This is the one to actually practice with. From the **Actions** tab → **Rollback** → **Run workflow**, give it the SHA of a previous good commit, and it rebuilds and redeploys exactly that version — bypassing whatever is currently on `main`. This simulates the single most commonly-asked CI/CD interview scenario: *"a deployment just broke prod, what do you do?"*
+This is the one to actually practice with. From the **Actions** tab → **Rollback** → **Run workflow**, give it the SHA of a previous good commit, and it rebuilds and redeploys exactly that version — bypassing whatever is currently on `main`. This simulates the single most commonly-asked CI/CD interview scenario: _"a deployment just broke prod, what do you do?"_
 
 ## Getting this live on GitHub Pages (takes ~5 minutes)
 
@@ -73,6 +73,7 @@ Do these in order — each maps to a real interview question from the prep doc:
 ## Extending toward a "senior-level" pipeline
 
 Once steps 1–6 feel natural:
+
 - Turn this into a two-package **monorepo** (e.g., split out a shared `Button` component into its own package) using Turborepo or Nx, and change CI to only test/build what changed
 - Swap the GitHub Pages deploy for **S3 + CloudFront**, and implement cache-busting/CDN invalidation by hand
 - Add a staging environment that deploys automatically on every merge to `main`, with production requiring the manual approval gate from exercise 4
