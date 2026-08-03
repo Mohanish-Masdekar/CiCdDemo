@@ -43,7 +43,7 @@ function App() {
       <p className="subtitle">
         A deliberately small app used to practice CI/CD pipelines.
       </p>
-
+      <p> Error </p>
       <form onSubmit={handleSubmit} className="task-form">
         <input
           value={input}
