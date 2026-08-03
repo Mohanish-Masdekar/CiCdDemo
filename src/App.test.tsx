@@ -26,7 +26,7 @@ describe("App", () => {
     await user.click(screen.getByRole("button", { name: "Add" }));
 
     expect(screen.getByText("Write interview notes")).toBeInTheDocument();
-    expect(screen.getByText("3 task(s) remainin")).toBeInTheDocument();
+    expect(screen.getByText("3 task(s) remaining")).toBeInTheDocument();
   });
 
   it("shows an error and does not add a task when input is empty", async () => {
